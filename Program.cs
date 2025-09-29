@@ -7,6 +7,10 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
+//inyeccion de dependencias
+// builder.Services.AddScoped<IHelloWorldService, HelloWorldService>();     //primera opcion
+builder.Services.AddScoped<IHelloWorldService>(p => new HelloWorldService());       //segunda opcion, mejor opcion
+
 var app = builder.Build();      //constructor
 
 // Configure the HTTP request pipeline.

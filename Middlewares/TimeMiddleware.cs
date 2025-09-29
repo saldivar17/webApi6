@@ -9,7 +9,7 @@ public class TimeMiddleware
         next = nextRequest;
     }
 
-    //toda la info. del request esta en el HttpContent y pasa al context
+    //toda la info. del request esta en el HttpContext y pasa al context
     public async Task Invoke(HttpContext context)
     {
         await next(context);        //agrega el middleware anterior
