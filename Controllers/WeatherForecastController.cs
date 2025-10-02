@@ -38,6 +38,7 @@ public class WeatherForecastController : ControllerBase
     [Route("[action]")]         //[action] nos permite utilizar el nombre del mentodo como ruta
     public IEnumerable<WeatherForecast> Get()
     {
+        _logger.LogInformation("Retornando la lista de WeatherForecast");
         return ListWeatherForecast;
     }
 

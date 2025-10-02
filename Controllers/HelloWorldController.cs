@@ -6,17 +6,20 @@ namespace webapi6.Controllers;
 [Route("api/[controller]")]     //enrutamiento a nivel de controlador
 public class HelloWorldController : ControllerBase
 {
+    private readonly ILogger<HelloWorldController> _logger;
     IHelloWorldService helloworldservice;       //recibiendo la dependencia de HElloWorldService
 
     //el contructor recibe las instancia que el inyector ha creado
-    public HelloWorldController(IHelloWorldService helloworld)
+    public HelloWorldController(IHelloWorldService helloworld, ILogger<HelloWorldController> logger)
     {
+        _logger = logger;
         helloworldservice = helloworld;
     }
 
     //metodo GET
     public IActionResult Get()
     {
+        _logger.LogInformation("retornando el saludo de HelloWorld");
         return Ok(helloworldservice.GetHelloWorld());   //devolver la info. de HelloWorldService
     }
 }
