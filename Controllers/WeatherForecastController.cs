@@ -32,10 +32,10 @@ public class WeatherForecastController : ControllerBase
     }
 
     [HttpGet(Name = "GetWeatherForecast")]      //enrutamiento a nivel de nuestras funciones
-    [Route("Get/weatherForecast")]
-    [Route("Get/weatherForecast2")]
-    [Route("Get/weatherForecast3")]
-    [Route("[action]")]         //[action] nos permite utilizar el nombre del mentodo como ruta
+    // [Route("Get/weatherForecast")]
+    // [Route("Get/weatherForecast2")]
+    // [Route("Get/weatherForecast3")]
+    // [Route("[action]")]         //[action] nos permite utilizar el nombre del mentodo como ruta
     public IEnumerable<WeatherForecast> Get()
     {
         _logger.LogInformation("Retornando la lista de WeatherForecast");

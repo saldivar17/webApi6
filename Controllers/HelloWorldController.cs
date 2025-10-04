@@ -17,6 +17,7 @@ public class HelloWorldController : ControllerBase
     }
 
     //metodo GET
+    [HttpGet]
     public IActionResult Get()
     {
         _logger.LogInformation("retornando el saludo de HelloWorld");
