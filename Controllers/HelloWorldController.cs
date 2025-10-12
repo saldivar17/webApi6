@@ -9,7 +9,7 @@ public class HelloWorldController : ControllerBase
     private readonly ILogger<HelloWorldController> _logger;
     IHelloWorldService helloworldservice;       //recibiendo la dependencia de HElloWorldService
 
-    //el contructor recibe las instancia que el inyector ha creado
+    //el contructor recibe las instancias que el inyector ha creado
     public HelloWorldController(IHelloWorldService helloworld, ILogger<HelloWorldController> logger)
     {
         _logger = logger;

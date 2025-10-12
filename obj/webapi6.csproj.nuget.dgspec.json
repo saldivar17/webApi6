@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\saldi\\OneDrive\\Escritorio\\platzi\\Csharp\\Curso API\\webapi6\\webapi6.csproj": {}
+    "C:\\Users\\saldi\\OneDrive\\Escritorio\\Platzi\\BackEnd Csharp\\Curso API\\webApi6\\webapi6.csproj": {}
   },
   "projects": {
-    "C:\\Users\\saldi\\OneDrive\\Escritorio\\platzi\\Csharp\\Curso API\\webapi6\\webapi6.csproj": {
+    "C:\\Users\\saldi\\OneDrive\\Escritorio\\Platzi\\BackEnd Csharp\\Curso API\\webApi6\\webapi6.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\saldi\\OneDrive\\Escritorio\\platzi\\Csharp\\Curso API\\webapi6\\webapi6.csproj",
+        "projectUniqueName": "C:\\Users\\saldi\\OneDrive\\Escritorio\\Platzi\\BackEnd Csharp\\Curso API\\webApi6\\webapi6.csproj",
         "projectName": "webapi6",
-        "projectPath": "C:\\Users\\saldi\\OneDrive\\Escritorio\\platzi\\Csharp\\Curso API\\webapi6\\webapi6.csproj",
+        "projectPath": "C:\\Users\\saldi\\OneDrive\\Escritorio\\Platzi\\BackEnd Csharp\\Curso API\\webApi6\\webapi6.csproj",
         "packagesPath": "C:\\Users\\saldi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\saldi\\OneDrive\\Escritorio\\platzi\\Csharp\\Curso API\\webapi6\\obj\\",
+        "outputPath": "C:\\Users\\saldi\\OneDrive\\Escritorio\\Platzi\\BackEnd Csharp\\Curso API\\webApi6\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

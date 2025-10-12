@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "R9kiftA1A6ajjSVjHm0XAvbxffqG0Xaxyvn8jgc9sP8KJc2DlbY8wcOHTedvBh5v0q47+sg2Xr/lBpv794WWTA==",
+  "dgSpecHash": "cY/XO/fZfX1jTvt0dyQYOU0bUQiAARW2m5BWdLqGkAfIsSSDnXbkSAFPwBTImt3VoaODPuu/78m+nmFSNXNPUw==",
   "success": true,
-  "projectFilePath": "C:\\Users\\saldi\\OneDrive\\Escritorio\\platzi\\Csharp\\Curso API\\webapi6\\webapi6.csproj",
+  "projectFilePath": "C:\\Users\\saldi\\OneDrive\\Escritorio\\Platzi\\BackEnd Csharp\\Curso API\\webApi6\\webapi6.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\saldi\\.nuget\\packages\\microsoft.csharp\\4.5.0\\microsoft.csharp.4.5.0.nupkg.sha512",
     "C:\\Users\\saldi\\.nuget\\packages\\microsoft.data.sqlclient\\2.1.7\\microsoft.data.sqlclient.2.1.7.nupkg.sha512",
